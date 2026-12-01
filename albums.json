@@ -1,0 +1,105 @@
+[
+  {
+    "id":1,
+    "name": "BOYNEXTDOOR",
+    "img_src":"https://raw.githubusercontent.com/chaehyun66/albumApp-data/main/photo/artist_1.jpg",
+    "albums":[
+      {
+        "id":1,
+        "name":"HOW?",
+        "genre":"댄스",
+        "description":"미니 2집 HOW?는 첫사랑 이야기 3부작의 대미를 장식하는 앨범으로, 만남과 이별 사이의 다양한 상황과 감정에 집중한 앨범이다. 자신들의 언어로 다양한 감정을 노래하며, 누구나 한번쯤 겪는 첫사랑의 기억을 자극하고 공감대를 형성한다.",
+        "releaseDate":"2023.09.04",
+        "tracks":"1. OUR\n2. Amnesia\n3. So lets go see the stars\n4. Earth,Wind&Fire\n5. lifeiscool\n6. Dear. My Darling",
+        "img_src":"https://raw.githubusercontent.com/chaehyun66/albumApp-data/main/photo/album_1.jpg"
+      },
+      {
+        "id":2,
+        "name":"The Action",
+        "genre":"랩/힙합",
+        "description":"The Action은 성장을 향한 보이넥스트도어의 열망을 함축한 앨범이다. 성장하려면 현재에 머물러서는 안된다. 도전하고 행동에 나서야만 한 단계 나아갈 수 있다. 보이넥스트도어는 앞으로 나아가기 위해 기꺼이 발걸음을 뗀다.",
+        "releaseDate":"2025.10.20",
+        "tracks":"1. Live In Paris\n2. Hollywood Action\n3. JAM!\n4. Bathroom\n5. 있잖아",
+        "img_src":"https://raw.githubusercontent.com/chaehyun66/albumApp-data/main/photo/album_2.jpg"
+      },
+      {
+        "id":3,
+        "name":"HOME",
+        "genre":"랩/힙합",
+        "description":"앨범명 HOME은 가장 개인적 공간인 집을 의미한다. 여섯 멤버는 HOME에서 그간 마음속 깊숙이 간직해온 진심을 털어놓는다.",
+        "releaseDate":"2026.06.08",
+        "tracks":"1. 06070\n2. VIRAL\n3. 똑똑똑\n4. ADIOS!\n5. Upside Down\n6. DIVE\n7. 기억해줘요\n8. I Wonder",
+        "img_src":"https://raw.githubusercontent.com/chaehyun66/albumApp-data/main/photo/album_3.png"
+      },
+    ]
+  },
+  {
+    "id":2,
+    "name": "NCT DREAM",
+    "img_src":"https://raw.githubusercontent.com/chaehyun66/albumApp-data/main/photo/artist_2.jpg",
+    "albums":[
+      {
+        "id":4,
+        "name":"We Boom",
+        "genre":"랩/힙합",
+        "description":"세 번째 미니앨범 We Boom은 어반 팝, 트랩, 모타운, 힙합, 팝 등 다양한 장르의 곡이 수록되어있어, NCT DREAM의 다채로운 음악 감성을 만나기에 충분하다.",,
+        "releaseDate":"2019.07.29",
+        "tracks":"1. BOOM\n2. STRONGER\n3. 119\n4. 사랑이 좀 어려워\n5. Best Friend\n6. Dream Run",
+        "img_src":"https://raw.githubusercontent.com/chaehyun66/albumApp-data/main/photo/album_4.jpg"
+      },
+      {
+        "id":5,
+        "name":"Candy",
+        "genre":"댄스",
+        "description":"H.O.T가 발표한 Candy를 NCT DREAM만의 색깔로 재해석해 원곡의 경쾌한 멜로디에 청량하고 힙한 매력을 더한 편곡이 듣는 재미를 배가시킨다. 그외 6곡으로 구성되어있어, NCT DREAM의 겨울 감성을 만나기에 충분하다.",
+        "releaseDate":"2022.12.16",
+        "tracks":"1. Candy\n2. Graduation\n3. Tangerine Love\n4. 입김\n5. 문\n6. 발자국",
+        "img_src":"https://raw.githubusercontent.com/chaehyun66/albumApp-data/main/photo/album_5.jpg"
+      },
+      {
+        "id":6,
+        "name":"Beat It Up",
+        "genre":"랩/힙합",
+        "description":"NCT DREAM이 한계를 깨고, 자신들만의 속도로 또 한 번 세상을 흔든다. 이번 앨범을 통해 여전히 성장하고 있는 자신들의 여정 속에서 앞으로 보여줄 것이 훨신 더 많다는 확신과 자신들만의 속도와 방식으로 나아가겠다는 당당한 메시지를 전한다.",
+        "releaseDate":"2025.11.17",
+        "tracks":"1. Beat It Up\n2. Rush\n3. Cold Coffee\n4. Butterflies\n5. Tempo\n6. TRICKY",
+        "img_src":"https://raw.githubusercontent.com/chaehyun66/albumApp-data/main/photo/album_6.jpg"
+      }
+    ]
+  },
+  {
+    "id":3,
+    "name":"ILLIT",
+    "img_src":"https://raw.githubusercontent.com/chaehyun66/albumApp-data/main/photo/artist_3.jpg",
+    "albums":[
+      {
+        "id":7,
+        "name":"SUPER REAL ME",
+        "genre":"댄스",
+        "description":"아일릿은 이번 앨범을 통해 나의 진짜 이야기가 곧 최고의 이야기라고 전한다. 자기 감정에 솔직하고 생각과 일상을 있는 그대로 표현하는 요즘 10대의 모습을 아일릿의 목소리로 전한다.",
+        "releaseDate":"2024.03.25",
+        "tracks":"1. My World\n2. Magnetic\n3. Midnight Fiction\n4. Lucky Girl Syndrome",
+        "img_src":"https://raw.githubusercontent.com/chaehyun66/albumApp-data/main/photo/album_7.jpg"
+      },
+      {
+        "id":8,
+        "name":"bomb",
+        "genre":"댄스",
+        "description":"bomb는 세상으로 나온 소녀들이 겪는 관계에 대한 이야기를 담았다. 좋아하는 상대와의 첫 데이트는 늘 긴장되고 설렌다. 여러 감각이 확장되는 순간 머릿속이 복잡해지지만 애매한 건 확실하게, 모를 땐 내 마음이 가는대로 움직인다. 솔직하고 유쾌한 아일릿 표 정공법을 보여준다.",
+        "releaseDate":"2025.06.16",
+        "tracks":"1. little Monster\n2. 빌려온 고양이\n3. jellyous\n4. oops!\n5. 밤소풍",
+        "img_src":"https://raw.githubusercontent.com/chaehyun66/albumApp-data/main/photo/album_8.jpg"
+      },
+      {
+        "id":9,
+        "name":"BREAK EVEN",
+        "genre":"댄스",
+        "description":"BREAK EVEN은 손실도 이익도 없는 관계의 손익분기점을 이야기하는 앨범이다. 이제껏 나는 마음을 다해 직진해왔지만 너는 모호한 태도로 일관할 뿐이다. 아일릿은 이 미지근한 관계에 마침표를 찍고 돌아오지 않는 대답에 진심을 건네는 건 멈추겠다고 다짐한다.",
+        "releaseDate":"2026.10.26",
+        "tracks":"1. Super in Love\n2. More\n3. 체포하겠어\n4. Pop",
+        "img_src":"https://raw.githubusercontent.com/chaehyun66/albumApp-data/main/photo/album_9.jpg"
+      }
+    ]
+  }
+]
+    
